@@ -1,0 +1,482 @@
+body{
+    background-color: purple;
+}
+
+/* CUADRO PRINCIPAL */
+.cuadro1 {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 40px 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.cuadro2{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    width: 90%;
+    margin: 100px auto;
+}
+.box1 {
+    width: 45%;
+    background-color: rgba(134, 11, 11, 0.7);
+    padding: 30px;
+    border-radius: 10px;
+    border: 2px solid #4CAF50;
+    text-align: center;
+}
+
+.box2 {
+    width: 45%;
+    background-color: rgba(78, 43, 177, 0.7);
+    padding: 30px;
+    border-radius: 10px;
+    border: 2px solid #4CAF50;
+    text-align: center;
+}
+
+.box3 {
+    width: 45%;
+    background-color: rgba(0, 89, 255, 0.7);
+    padding: 30px;
+    border-radius: 10px;
+    border: 2px solid #4CAF50;
+    text-align: center;
+}
+
+nav a {
+         display: block;
+         color: white;
+         text-decoration: none;
+         margin: 0 25px;
+         font-weight: bold;
+         padding: 20px 80px;
+         display: inline-block;
+         transition: all 0.3s ease;
+         font-size: 5;
+}
+
+/* TÃ­tulo */
+header{
+    color: burlywood;
+    font-weight: bolder;
+    font-size: 56px;
+}
+
+/* Texto Titulo */
+h1{
+    color: azure;
+    font-weight: bolder;
+    font-size: 22px;
+}
+
+/* CONTENEDOR DE LOS LIBROS */
+.libros{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 200px;
+    width: 90%;
+    margin: 0 auto;
+
+}
+
+/* TARJETA */
+.libro{
+    position: relative;
+    width: calc(33.333% - 20px);
+    max-width: 300px;
+    min-height: 480px;
+    background-color: rgba(0,0,0,0.6);
+    border-radius: 15px;
+    overflow: hidden;
+    padding: 15px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+/* IMAGEN */
+.libro img{
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* CONTENIDO DEL LIBRO */
+.libro-contenido {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* TITULO DEL LIBRO */
+.libro h3{
+    color: white;
+    font-size: 16px;
+    margin: 10px 0;
+    text-align: center;
+    min-height: 40px;
+}
+
+/* TEXTO DE PROGRESO */
+.libro p{
+    color: white;
+    font-size: 14px;
+    margin: 10px 0;
+    text-align: center;
+}
+
+/* BARRA DE PROGRESO */
+.barra{
+    width: 100%;
+    height: 12px;
+    background-color: #444;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-top: 10px;
+    border: 1px solid #666;
+}
+
+.relleno{
+    width: 0%;
+    height: 100%;
+    background-color: #4CAF50;
+    border-radius: 6px;
+    transition: width 0.5s ease;
+}
+
+/* NUMERO CIRCULAR */
+.numero{
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: yellow;
+    color: black;
+    font-weight: bold;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    z-index: 10;
+    border: 2px solid black;
+}
+
+/*RESUMENES*/
+.seccion-resumenes {
+    width: 100%;
+    padding: 0;
+    margin: 50px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+/*RESUMEN 1*/
+.content-Resumen1 {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.7); 
+    padding: 40px 20px;
+    border-radius: 15px;
+    border: 4px solid red;
+    text-align: center;
+    box-sizing: border-box;
+    margin-bottom: 30px;
+}
+.content-Resumen1 h2 {
+    color: burlywood;
+    font-weight: bold;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.content-Resumen1 p {
+    color: white; 
+    font-weight: bold;
+    font-size: 20px; 
+    margin-bottom: 15px;
+    text-align: left;
+}
+.contentResumen1 .cdc{
+    color: burlywood;
+    font-size: 22px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    text-align: left;
+    display: block;
+}
+.Harry1{
+    height: auto;
+    min-height: 1100px;
+    background-image: url("harry1.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: right bottom;
+    position: relative;
+}
+/*RESUMEN 2*/
+.content-Resumen2 {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.7); 
+    padding: 40px 20px;
+    border-radius: 15px;
+    border: 4px solid greenyellow;
+    text-align: center;
+    box-sizing: border-box;
+    margin-bottom: 30px;
+}
+.content-Resumen2 h2 {
+    color: burlywood;
+    font-weight: bold;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.content-Resumen2 p {
+    color: white; 
+    font-weight: bold;
+    font-size: 20px; 
+    margin-bottom: 15px;
+    text-align: left;
+}
+.contentResumen2 .cdc{
+    color: burlywood;
+    font-size: 22px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    text-align: left;
+    display: block;
+}
+.Harry2{
+    height: auto;
+    min-height: 1100px;
+    background-image: url("harry2.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: right bottom;
+    position: relative;
+}
+/*RESUMEN 3*/
+.content-Resumen3 {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.7); 
+    padding: 40px 20px;
+    border-radius: 15px;
+    border: 4px solid blue;
+    text-align: center;
+    box-sizing: border-box;
+    margin-bottom: 30px;
+}
+.content-Resumen3 h2 {
+    color: burlywood;
+    font-weight: bold;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.content-Resumen3 p {
+    color: white; 
+    font-weight: bold;
+    font-size: 20px; 
+    margin-bottom: 15px;
+    text-align: left;
+}
+.contentResumen3 .cdc{
+    color: burlywood;
+    font-size: 22px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    text-align: left;
+    display: block;
+}
+.Harry3{
+    height: auto;
+    min-height: 900px;
+    background-image: url("harry3.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: right bottom;
+    position: relative;
+}
+/*RESUMEN 4*/
+.content-Resumen4 {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.7); 
+    padding: 40px 20px;
+    border-radius: 15px;
+    border: 4px solid ORANGE;
+    text-align: center;
+    box-sizing: border-box;
+    margin-bottom: 30px;
+}
+.content-Resumen4 h2 {
+    color: burlywood;
+    font-weight: bold;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.content-Resumen4 p {
+    color: white; 
+    font-weight: bold;
+    font-size: 20px; 
+    margin-bottom: 15px;
+    text-align: left;
+}
+.contentResumen4 .cdc{
+    color: burlywood;
+    font-size: 22px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    text-align: left;
+    display: block;
+}
+.Harry4{
+    height: auto;
+    min-height: 900px;
+    background-image: url("harry4.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: right bottom;
+    position: relative;
+}
+/*RESUMEN 5*/
+.content-Resumen5 {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.7); 
+    padding: 40px 20px;
+    border-radius: 15px;
+    border: 4px solid purple;
+    text-align: center;
+    box-sizing: border-box;
+    margin-bottom: 30px;
+}
+.content-Resumen5 h2 {
+    color: burlywood;
+    font-weight: bold;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.content-Resumen5 p {
+    color: white; 
+    font-weight: bold;
+    font-size: 20px; 
+    margin-bottom: 15px;
+    text-align: left;
+}
+.contentResumen5 .cdc{
+    color: burlywood;
+    font-size: 22px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    text-align: left;
+    display: block;
+}
+.Harry5{
+    height: auto;
+    min-height: 900px;
+    background-image: url("harry5.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: right bottom;
+    position: relative;
+}
+/*RESUMEN 6*/
+.content-Resumen6 {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.7); 
+    padding: 40px 20px;
+    border-radius: 15px;
+    border: 4px solid green;
+    text-align: center;
+    box-sizing: border-box;
+    margin-bottom: 30px;
+}
+.content-Resumen6 h2 {
+    color: burlywood;
+    font-weight: bold;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.content-Resumen6 p {
+    color: white; 
+    font-weight: bold;
+    font-size: 20px; 
+    margin-bottom: 15px;
+    text-align: left;
+}
+.contentResumen6 .cdc{
+    color: burlywood;
+    font-size: 22px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    text-align: left;
+    display: block;
+}
+.Harry6{
+    height: auto;
+    min-height: 900px;
+    background-image: url("harry6.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: right bottom;
+    position: relative;
+}
+/*RESUMEN 7*/
+.content-Resumen7 {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.7); 
+    padding: 40px 20px;
+    border-radius: 15px;
+    border: 4px solid yellow;
+    text-align: center;
+    box-sizing: border-box;
+    margin-bottom: 30px;
+}
+.content-Resumen7 h2 {
+    color: burlywood;
+    font-weight: bold;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.content-Resumen7 p {
+    color: white; 
+    font-weight: bold;
+    font-size: 20px; 
+    margin-bottom: 15px;
+    text-align: left;
+}
+.contentResumen7 .cdc{
+    color: burlywood;
+    font-size: 22px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    text-align: left;
+    display: block;
+}
+.Harry7{
+    height: auto;
+    min-height: 900px;
+    background-image: url("harry7.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: right bottom;
+    position: relative;
+}
+.cprght{
+    font-size: 25px;
+    color: white ;
+}
+.btn{
+    margin-left: 1500px;
+    text-align: right;
+    text-decoration: none;
+    background-color: rgba(51, 104, 21, 0.76);
+    color: white;
+    font-size: 20px;
+    padding: 15px;
+    border-radius: 10px;
+}
