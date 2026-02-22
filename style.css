@@ -480,3 +480,35 @@ h1{
     padding: 15px;
     border-radius: 10px;
 }
+
+.harry{
+    animation-name:anim1;
+    animation-duration:4s;
+    animation-iteration-count:2;
+    animation-fill-mode:forwards;
+    animation-delay:2s;
+    animation-timing-function:ease-in;
+}
+.harry:hover{
+    animation-play-state:paused;
+}
+@keyframes anim1{
+    0%{
+        transform:rotate(0deg);
+    }
+    100%{
+        transform:rotate(360deg);
+    }
+}
+
+.pagina{
+    min-width:500px;
+    max-width:3900px;
+    min-height:530vh;
+    max-height:6660vh;
+}
+.titexto{
+    position:sticky;
+    left:0;
+    top:0;
+}
